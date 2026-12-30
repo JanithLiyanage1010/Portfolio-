@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Janith Liyanage - Software Engineer Portfolio</title>
+    <meta name="description"
+        content="Premium Software Engineer Portfolio of Janith Liyanage. Discover my projects, skills, and professional experience.">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Scroll Progress -->
+    <div class="progress-container">
+        <div class="progress-bar" id="myBar"></div>
+    </div>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <a href="#hero" class="nav-logo">JL.</a>
+        <ul class="nav-links">
+            <li><a href="#hero" class="active">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#services">What I Do</a></li>
+            <li><a href="#certifications">Certs</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Global Animation Background -->
+    <div class="animation-background">
+        <canvas id="scroll-image"></canvas>
+    </div>
+
+    <!-- 1. HERO / INTRO SECTION -->
+    <section id="hero">
+        <div class="hero-container">
+            <div class="hero-overlay">
+                <div class="hero-content reveal">
+                    <h1 id="hero-name">Loading...</h1>
+                    <h2 id="hero-title">Loading...</h2>
+                    <p id="hero-subtitle">Loading...</p>
+                    <div class="hero-buttons">
+                        <a href="#projects" class="btn btn-primary">View My Work</a>
+                        <a href="#contact" class="btn">Contact Me</a>
+                    </div>
+                </div>
+
+                <div class="scroll-indicator">
+                    <span>Scroll to Explore</span>
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. ABOUT ME -->
+    <section id="about">
+        <h2 class="section-title"><span>About</span> Me</h2>
+        <div class="about-grid">
+            <div class="about-visual reveal">
+                <img src="Face 2.jpeg" alt="Janith Liyanage">
+            </div>
+            <div class="about-text reveal">
+                <p id="about-text">Loading...</p>
+                <a href="#" class="btn btn-primary">Download CV <i class="fas fa-download"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. SKILLS -->
+    <section id="skills">
+        <h2 class="section-title">My <span>Skills</span></h2>
+        <div id="skills-container" class="skills-wrapper">
+            <!-- Dynamic Data -->
+        </div>
+    </section>
+
+    <!-- 4. EDUCATION -->
+    <section id="education">
+        <h2 class="section-title"><span>Education</span> & Qualifications</h2>
+        <div id="education-timeline" class="timeline">
+            <!-- Dynamic Data -->
+        </div>
+    </section>
+
+    <!-- 5. PROJECTS -->
+    <section id="projects">
+        <h2 class="section-title">Featured <span>Projects</span></h2>
+        <div class="project-filters reveal">
+            <button class="filter-btn active" data-filter="all"><i class="fas fa-th-large"></i> All</button>
+            <button class="filter-btn" data-filter="Digital Marketing"><i class="fas fa-bullhorn"></i> Digital
+                Marketing</button>
+            <button class="filter-btn" data-filter="Social Media"><i class="fas fa-share-alt"></i> Social Media</button>
+            <button class="filter-btn" data-filter="Design"><i class="fas fa-palette"></i> Design</button>
+            <button class="filter-btn" data-filter="AI"><i class="fas fa-robot"></i> AI</button>
+            <button class="filter-btn" data-filter="Software"><i class="fas fa-code"></i> Software</button>
+        </div>
+        <div id="projects-grid" class="projects-grid">
+            <!-- Dynamic Data -->
+        </div>
+    </section>
+
+    <!-- 6. EXPERIENCE -->
+    <section id="experience">
+        <h2 class="section-title">Professional <span>Experience</span></h2>
+        <div id="experience-timeline" class="timeline">
+            <!-- Dynamic Data -->
+        </div>
+    </section>
+
+    <!-- 8. WHAT I DO -->
+    <section id="services">
+        <h2 class="section-title"><span>What</span> I Do</h2>
+        <div id="services-grid" class="services-grid">
+            <!-- Dynamic Data -->
+        </div>
+    </section>
+
+    <!-- 10. CERTIFICATIONS -->
+    <section id="certifications">
+        <h2 class="section-title"><span>Certifications</span> & Achievements</h2>
+        <div id="certs-grid" class="certs-grid">
+            <!-- Dynamic Data -->
+        </div>
+    </section>
+
+    <!-- 11. CONTACT SECTION -->
+    <section id="contact">
+        <h2 class="section-title">Get In <span>Touch</span></h2>
+        <div class="contact-container">
+            <div class="contact-info reveal">
+                <h3>Let's build something together!</h3>
+                <p>Feel free to reach out for collaborations, opportunities, or just to say hi.</p>
+                <div class="contact-item mt-4">
+                    <i class="fas fa-envelope"></i>
+                    <span>janithliyange1010@gmail.com</span>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-phone"></i>
+                    <span>+94 76 437 8727</span>
+                </div>
+                <div class="contact-item">
+                    <i class="fab fa-linkedin"></i>
+                    <a href="#" style="color: var(--text-secondary); text-decoration: none;">linkedin.com/in/janith</a>
+                </div>
+                <div class="contact-item">
+                    <i class="fab fa-github"></i>
+                    <a href="#" style="color: var(--text-secondary); text-decoration: none;">github.com/janith</a>
+                </div>
+            </div>
+
+            <form class="contact-form reveal">
+                <input type="text" placeholder="Your Name" required>
+                <input type="email" placeholder="Your Email" required>
+                <input type="text" placeholder="Subject">
+                <textarea placeholder="Your Message" required></textarea>
+                <button type="submit" class="btn btn-primary" style="border: none;">Send Message <i
+                        class="fas fa-paper-plane"></i></button>
+            </form>
+        </div>
+    </section>
+
+    <!-- 12. FOOTER -->
+    <footer>
+        <h2 style="margin-bottom: 10px;">Janith Liyanage</h2>
+        <p style="color: var(--text-secondary);">Software Engineer | Web Developer</p>
+        <div class="footer-links">
+            <a href="#"><i class="fab fa-github"></i></a>
+            <a href="#"><i class="fab fa-linkedin"></i></a>
+            <a href="#"><i class="fas fa-envelope"></i></a>
+        </div>
+        <p style="font-size: 0.9rem; color: var(--text-secondary);">&copy; 2026 Janith Liyanage. All Rights Reserved.
+        </p>
+    </footer>
+
+    <!-- JS -->
+    <script src="js/data.js"></script>
+    <script src="js/animation.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>
